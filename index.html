@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Расписание ФМК/БО263-3/1 — 5 семестр 2026/27</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f5f2;
+    --card: #ffffff;
+    --ink: #16150f;
+    --muted: #6b6a62;
+    --line: #e2e0d8;
+    --accent: #1f4fd8;
+    --accent-ink: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141412;
+      --card: #1e1e1b;
+      --ink: #f2f1ec;
+      --muted: #a3a199;
+      --line: #33322c;
+      --accent: #7ea2ff;
+      --accent-ink: #101018;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 26px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 14px; }
+  a.btn {
+    display: block;
+    padding: 13px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    text-decoration: none;
+    color: var(--ink);
+    margin-bottom: 10px;
+    font-weight: 500;
+  }
+  a.btn:last-child { margin-bottom: 0; }
+  a.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+  a.btn small { display: block; font-weight: 400; opacity: 0.75; font-size: 13px; }
+  .url {
+    display: flex; gap: 8px; align-items: center;
+  }
+  .url input {
+    flex: 1; min-width: 0;
+    font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+    padding: 11px 12px;
+    border-radius: 9px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+  }
+  .url button {
+    padding: 11px 14px;
+    border-radius: 9px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  ul { padding-left: 20px; margin: 0; color: var(--muted); }
+  li { margin-bottom: 7px; }
+  footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 28px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Расписание ФМК/БО263-3/1</h1>
+  <p class="sub">5 семестр 2026/27 · СПбГИК · 2 сентября — 23 декабря 2026 · время московское</p>
+
+  <div class="card">
+    <h2>Подписаться</h2>
+    <a class="btn primary" id="webcal" href="#">Добавить в календарь телефона
+      <small>iPhone, Mac, Android с приложением календаря, Outlook</small></a>
+    <a class="btn" id="google" href="#" target="_blank" rel="noopener">Google Календарь
+      <small>откроется диалог «Добавить календарь по URL»</small></a>
+    <a class="btn" id="outlook" href="#" target="_blank" rel="noopener">Outlook в браузере
+      <small>outlook.live.com</small></a>
+    <a class="btn" id="download" href="schedule.ics" download>Скачать .ics файлом
+      <small>разовый импорт без обновлений</small></a>
+  </div>
+
+  <div class="card">
+    <h2>Ссылка для подписки</h2>
+    <div class="url">
+      <input id="link" readonly value="">
+      <button id="copy" type="button">Копировать</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Важно</h2>
+    <ul>
+      <li>Подписка живая: правки в репозитории появляются у всех подписчиков автоматически.</li>
+      <li>Календари обновляются не мгновенно — Google обычно раз в 8–24 часа, Apple можно настроить на каждый час.</li>
+      <li>Скачанный файл — разовый импорт, обновления в него не придут.</li>
+    </ul>
+  </div>
+
+  <footer><a href="https://github.com/teocreate/schedule">github.com/teocreate/schedule</a></footer>
+</main>
+
+<script>
+  var base = location.protocol === 'file:'
+    ? 'https://teocreate.github.io/schedule/'
+    : location.href.replace(/index\.html$/, '').replace(/[^/]*$/, '');
+  var ics = base + 'schedule.ics';
+  var webcal = ics.replace(/^https?:/, 'webcal:');
+
+  document.getElementById('link').value = ics;
+  document.getElementById('webcal').href = webcal;
+  document.getElementById('google').href =
+    'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(webcal);
+  document.getElementById('outlook').href =
+    'https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(ics) +
+    '&name=' + encodeURIComponent('ФМК/БО263-3/1');
+
+  document.getElementById('copy').addEventListener('click', function () {
+    var btn = this;
+    var input = document.getElementById('link');
+    input.select();
+    var done = function () { btn.textContent = 'Скопировано'; setTimeout(function () { btn.textContent = 'Копировать'; }, 1600); };
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(input.value).then(done, function () { document.execCommand('copy'); done(); });
+    } else {
+      document.execCommand('copy');
+      done();
+    }
+  });
+</script>
+</body>
+</html>

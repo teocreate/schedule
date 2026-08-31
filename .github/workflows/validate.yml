@@ -1,0 +1,20 @@
+name: Validate calendar
+
+on:
+  push:
+    paths:
+      - "**.ics"
+      - "tools/validate_ics.py"
+      - ".github/workflows/validate.yml"
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/validate_ics.py schedule.ics
