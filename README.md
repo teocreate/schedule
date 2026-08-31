@@ -87,4 +87,7 @@ Source: GitHub Actions**. После этого появятся адреса п
 - подписка — `https://teocreate.github.io/schedule/schedule.ics`
 - диплинк — `webcal://teocreate.github.io/schedule/schedule.ics`
 
-Ссылки на `raw.githubusercontent.com` работают и без Pages, они полностью равноценны.
+Ссылки на `raw.githubusercontent.com` работают и без Pages — проверено, файл отдаётся.
+Разница одна: raw отдаёт его с заголовком `text/plain`, а Pages — с `text/calendar`.
+Практически всем клиентам это безразлично, но если какой-то календарь заупрямится
+на raw-ссылке, включите Pages и дайте ссылку оттуда.
