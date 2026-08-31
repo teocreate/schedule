@@ -45,7 +45,16 @@ def check(path):
 
     events = sum(1 for line in unfolded if line == "BEGIN:VEVENT")
     uids = [line[4:] for line in unfolded if line.startswith("UID:")]
-    starts = [line for line in unfolded if line.startswith("DTSTART")]
+
+    # DTSTART считаем только внутри VEVENT — у VTIMEZONE он свой
+    starts, in_event = [], False
+    for line in unfolded:
+        if line == "BEGIN:VEVENT":
+            in_event = True
+        elif line == "END:VEVENT":
+            in_event = False
+        elif in_event and line.startswith("DTSTART"):
+            starts.append(line)
 
     if events == 0:
         errors.append("в календаре нет ни одного события")
@@ -57,7 +66,7 @@ def check(path):
     if len(starts) < events:
         errors.append("не у всех событий есть DTSTART")
 
-    dates = sorted(s.split(":")[-1] for s in starts if ";TZID=" in s or s.startswith("DTSTART:"))
+    dates = sorted(s.split(":")[-1] for s in starts)
     print(f"{path}: событий {events}, UID уникальных {len(set(uids))}")
     if dates:
         print(f"  период: {dates[0]} — {dates[-1]}")
