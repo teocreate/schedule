@@ -2215,4 +2215,219 @@ SUMMARY:История искусства Востока (Практик
 DESCRIPTION:доц. Сухоруков С.А.\nФМК/БО263-3/1
 LOCATION:Миллионная ул\, 1 лит. А
 END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-fc618333@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20261225T121000
+DTEND;TZID=Europe/Moscow:20261225T134000
+SUMMARY:История зарубежного искусства XVII - XVI
+ II вв. (зачет)
+DESCRIPTION:Преподаватель: ст.преп. Шевелева Е.
+ В
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-6f18e6ab@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20261228T121000
+DTEND;TZID=Europe/Moscow:20261228T134000
+SUMMARY:Декоративно-прикладное искусство в 
+ исследовательских практиках искусствов
+ едения (зачет)
+DESCRIPTION:Преподаватель: доц. Исаева О.А
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-66c9c73b@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20261229T135000
+DTEND;TZID=Europe/Moscow:20261229T152000
+SUMMARY:История зарубежного театра (зачет)
+DESCRIPTION:Преподаватель: доц. Слесарь Е.А
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-b5db21c7@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20261230T171000
+DTEND;TZID=Europe/Moscow:20261230T184000
+SUMMARY:НИР практика/Научно-исследовательск
+ ая работа (Зачет с оценкой)
+DESCRIPTION:Преподаватель: доц. Омельяненко М.
+ В
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-b3686246@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270111T121000
+DTEND;TZID=Europe/Moscow:20270111T134000
+SUMMARY:История художественных стилей (конс
+ ультация)
+DESCRIPTION:Преподаватель: доц. Исаева О.А
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-1a945393@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270112T153000
+DTEND;TZID=Europe/Moscow:20270112T170000
+SUMMARY:История художественных стилей (экза
+ мен)
+DESCRIPTION:Преподаватель: доц. Исаева О.А
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-d468c81b@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270112T171000
+DTEND;TZID=Europe/Moscow:20270112T184000
+SUMMARY:История художественных стилей (экза
+ мен)
+DESCRIPTION:Преподаватель: доц. Исаева О.А
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-f4849566@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270113T171000
+DTEND;TZID=Europe/Moscow:20270113T184000
+SUMMARY:Методология истории искусства (курс
+ овая работа)
+DESCRIPTION:Преподаватель: доц. Омельяненко М.
+ В
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-3fcb4b88@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270114T171000
+DTEND;TZID=Europe/Moscow:20270114T184000
+SUMMARY:Методология истории искусства (заче
+ т)
+DESCRIPTION:Преподаватель: доц. Омельяненко М.
+ В
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-1bad077f@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270115T153000
+DTEND;TZID=Europe/Moscow:20270115T170000
+SUMMARY:История искусства Северного Возрожд
+ ения (консультация)
+DESCRIPTION:Преподаватель: проф. Арутюнян Ю.И
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-654912c8@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270118T101000
+DTEND;TZID=Europe/Moscow:20270118T114000
+SUMMARY:История искусства Северного Возрожд
+ ения (экзамен)
+DESCRIPTION:Преподаватель: проф. Арутюнян Ю.И
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-8de65732@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270118T121000
+DTEND;TZID=Europe/Moscow:20270118T134000
+SUMMARY:История искусства Северного Возрожд
+ ения (экзамен)
+DESCRIPTION:Преподаватель: проф. Арутюнян Ю.И
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-f6b02e3e@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270119T171000
+DTEND;TZID=Europe/Moscow:20270119T184000
+SUMMARY:История ювелирного искусства (консу
+ льтация)
+DESCRIPTION:Преподаватель: зав.каф. Габриэль Г.
+ Н
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-d3a35698@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270120T121000
+DTEND;TZID=Europe/Moscow:20270120T134000
+SUMMARY:История ювелирного искусства (экзам
+ ен)
+DESCRIPTION:Преподаватель: зав.каф. Габриэль Г.
+ Н
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-ba431e87@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270120T135000
+DTEND;TZID=Europe/Moscow:20270120T152000
+SUMMARY:История ювелирного искусства (экзам
+ ен)
+DESCRIPTION:Преподаватель: зав.каф. Габриэль Г.
+ Н
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-005016a6@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270121T153000
+DTEND;TZID=Europe/Moscow:20270121T170000
+SUMMARY:История искусства Востока (консульт
+ ация)
+DESCRIPTION:Преподаватель: доц. Сухоруков С.А
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-266c7b66@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270122T153000
+DTEND;TZID=Europe/Moscow:20270122T170000
+SUMMARY:История искусства Востока (экзамен)
+DESCRIPTION:Преподаватель: доц. Сухоруков С.А
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-10f94336@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270122T171000
+DTEND;TZID=Europe/Moscow:20270122T184000
+SUMMARY:История искусства Востока (экзамен)
+DESCRIPTION:Преподаватель: доц. Сухоруков С.А
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-7e522a69@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270125T185000
+DTEND;TZID=Europe/Moscow:20270125T202000
+SUMMARY:История русского искусства XIX- начал
+ а XX вв. (консультация)
+DESCRIPTION:Преподаватель: доц. Громов Ф.Ю
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-7d28372b@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270126T185000
+DTEND;TZID=Europe/Moscow:20270126T202000
+SUMMARY:История русского искусства XIX- начал
+ а XX вв. (экзамен)
+DESCRIPTION:Преподаватель: доц. Громов Ф.Ю
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
+BEGIN:VEVENT
+UID:spbgik-664f23c4@spbgik.ru
+DTSTAMP:20261226T133620Z
+DTSTART;TZID=Europe/Moscow:20270126T203000
+DTEND;TZID=Europe/Moscow:20270126T220000
+SUMMARY:История русского искусства XIX- начал
+ а XX вв. (экзамен)
+DESCRIPTION:Преподаватель: доц. Громов Ф.Ю
+LOCATION:Миллионная ул\, 1 лит. А
+END:VEVENT
 END:VCALENDAR
